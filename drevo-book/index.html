@@ -60,6 +60,8 @@ input::placeholder{font:19px/1.2 Georgia,serif;color:#626c5d;opacity:1}
 @media(min-width:761px) and (min-aspect-ratio:5/6) and (max-height:610px){
  main{padding-block:32px 65px}h1{font-size:min(9vw,14svh)}.field,.submit{height:44px}
 }
+.ageMark{position:absolute;-webkit-font-smoothing:antialiased;color:#fffdf6;font:300 clamp(20px,1.65vw,28px)/1.1 system-ui,sans-serif;letter-spacing:-.03em;text-shadow:0 1px 3px #162319dd,0 0 10px #172113ba;pointer-events:none;right:max(clamp(20px,4vw,70px),env(safe-area-inset-right));bottom:max(4.5svh,24px + env(safe-area-inset-bottom),100% - 100svh + 28px)}
+@media(max-width:760px),(max-aspect-ratio:10/12){.ageMark{bottom:max(24px + env(safe-area-inset-bottom),100% - 100svh + 24px)}}
 </style></head>
 <body>
 <main>
@@ -79,11 +81,12 @@ input::placeholder{font:19px/1.2 Georgia,serif;color:#626c5d;opacity:1}
 <noscript>Для чтения включите JavaScript в браузере.</noscript>
 </form>
 </div>
+ <span class="ageMark">18+</span>
 </main>
 <script>
 (()=>{
 'use strict';
-const config={"salt":"UV9I5mjlqfv3KSzQpfTqjA==","wrapIV":"3mQe0n0m8KPXdz09","bookIV":"U+RWgXVrZridXIcb","envelope":"dT0PTuujLpIhOYeCahVxVDWA2NEpPH0HS+XnTfMaoAAnwKBL51Ygdq18f5bdLfnz","rounds":600000,"file":"book-ec6070f2d67f.bin","size":24282705};
+const config={"salt":"J/7g0/4MUH8FzCqW1vCeCA==","wrapIV":"y0GNAA1SqjbnaqGI","bookIV":"3CNeWlFax6YQpGEb","envelope":"PzexwgPiqrLc4+gLO+MHa9waOcDFPVhP+k+ZEv7eGzBFc1qVp2SnJdLjF4UPAS7k","rounds":600000,"file":"book-75bf5f990a55.bin","size":24283228};
 const id=x=>document.getElementById(x);
 const form=id('gate'),password=id('pass'),note=id('note'),toggle=id('eye');
 const button=form.querySelector('.submit'),caption=button.querySelector('span');
